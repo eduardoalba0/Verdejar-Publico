@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/espaco_muito_pequeno">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/card_perfil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="@dimen/raio_circulo_medio">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp">
+
+            <ImageView
+                android:id="@+id/img_usuario"
+                android:layout_width="@dimen/componente_muito_pequeno"
+                android:layout_height="@dimen/componente_muito_pequeno"
+                android:layout_centerVertical="true"
+                android:background="@drawable/shape_circulo_branco"
+                android:contentDescription="@string/str_perfil"
+                android:src="@drawable/ic_usuario" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/bt_usuario"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:paddingStart="@dimen/espaco_muito_pequeno"
+                android:layout_toEndOf="@id/img_usuario"
+                app:boxBackgroundColor="@color/white"
+                app:endIconDrawable="@drawable/ic_proximo"
+                app:endIconMode="custom"
+                app:endIconTint="?attr/colorPrimary"
+                app:hintEnabled="true"
+                app:hintTextColor="?attr/colorPrimaryDark">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edt_usuario"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@color/float_transparent"
+                    android:padding="0dp"
+                    android:layout_marginBottom="0dp"
+                    android:enabled="false"
+                    android:inputType="none"
+                    android:textColor="?attr/colorPrimaryDark"
+                    android:textSize="@dimen/texto_normal" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/card_pager"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="-20dp"
+        android:background="@drawable/shape_quadrado_arr_verde"
+        android:elevation="5dp"
+        android:paddingStart="@dimen/espaco_pequeno"
+        android:paddingEnd="@dimen/espaco_pequeno">
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tab_solicitacoes"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/componente_muito_pequeno"
+            app:tabBackground="@color/float_transparent"
+            app:tabGravity="fill"
+            app:tabIconTint="@color/white"
+            app:tabIndicatorColor="@color/ms_white"
+            app:tabIndicatorGravity="bottom"
+            app:tabMode="fixed"
+            app:tabTextColor="@color/white">
+
+            <com.google.android.material.tabs.TabItem
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/str_solicitacao_em_andamento" />
+
+            <com.google.android.material.tabs.TabItem
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/str_solicitacao_encerrada" />
+        </com.google.android.material.tabs.TabLayout>
+    </LinearLayout>
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/card_pager"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/card_perfil"
+        android:layout_marginTop="@dimen/espaco_grande"
+        app:cardCornerRadius="@dimen/raio_circulo_pequeno">
+
+        <androidx.viewpager.widget.ViewPager
+            android:id="@+id/pager_solicitacoes"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/espaco_grande"
+            android:scrollbars="vertical" />
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

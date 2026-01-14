@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/view_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:transitionName="base_transition">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:padding="@dimen/espaco_muito_pequeno">
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_perfil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/raio_circulo_medio">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="5dp">
+
+                <ImageView
+                    android:id="@+id/img_usuario"
+                    android:layout_width="@dimen/componente_muito_pequeno"
+                    android:layout_height="@dimen/componente_muito_pequeno"
+                    android:layout_centerVertical="true"
+                    android:background="@drawable/shape_circulo_branco"
+                    android:contentDescription="@string/str_perfil"
+                    android:src="@drawable/ic_usuario" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/bt_usuario"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:paddingStart="@dimen/espaco_muito_pequeno"
+                    android:layout_toEndOf="@id/img_usuario"
+                    app:boxBackgroundColor="@color/white"
+                    app:endIconDrawable="@drawable/ic_proximo"
+                    app:endIconMode="custom"
+                    app:endIconTint="?attr/colorPrimary"
+                    app:hintEnabled="true"
+                    app:hintTextColor="?attr/colorPrimaryDark">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/edt_usuario"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@color/float_transparent"
+                        android:padding="0dp"
+                        android:layout_marginBottom="0dp"
+                        android:enabled="false"
+                        android:inputType="none"
+                        android:textColor="?attr/colorPrimaryDark"
+                        android:textSize="@dimen/texto_normal" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_map"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/espaco_grande"
+            app:cardCornerRadius="@dimen/raio_circulo_pequeno"
+            app:cardPreventCornerOverlap="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/componente_gigante"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <fragment
+                    android:id="@+id/map"
+                    android:name="com.google.android.gms.maps.SupportMapFragment"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_ultimas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_grande"
+            app:cardCornerRadius="@dimen/raio_circulo_pequeno"
+            app:cardPreventCornerOverlap="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/espaco_muito_pequeno"
+                    android:text="@string/str_ultimas_solicitacoes"
+                    android:textAllCaps="true"
+                    android:textColor="?attr/colorSecondary"
+                    android:textSize="@dimen/texto_normal" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_ultimas"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="@dimen/espaco_muito_pequeno"
+                    tools:listitem="@layout/adapter_solicitacoes" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_pendentes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_grande"
+            app:cardCornerRadius="@dimen/raio_circulo_pequeno"
+            app:cardPreventCornerOverlap="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/espaco_muito_pequeno"
+                    android:text="@string/str_aguardando_conexao"
+                    android:textAllCaps="true"
+                    android:textColor="?attr/colorSecondary"
+                    android:textSize="@dimen/texto_normal" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_pendentes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/espaco_muito_pequeno"
+                    tools:listitem="@layout/adapter_solicitacoes" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/espaco_pequeno">
+
+    <TextView
+        android:id="@+id/tv_titulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Árvore"
+        android:textAllCaps="true"
+        android:padding="@dimen/espaco_muito_pequeno"
+        android:textColor="?attr/colorPrimary"
+        android:textSize="@dimen/texto_normal" />
+
+    <TextView
+        android:id="@+id/tb_subtitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="@dimen/espaco_muito_pequeno"
+        android:text="Selecione uma espécie de árvore"
+        android:textColor="?attr/colorPrimaryDark"
+        android:textSize="@dimen/texto_pequeno" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_margin="@dimen/espaco_pequeno"
+        android:background="@color/ms_material_grey_400" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_arvores"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/espaco_grande"
+        tools:listitem="@layout/adapter_arvores" />
+
+</LinearLayout>

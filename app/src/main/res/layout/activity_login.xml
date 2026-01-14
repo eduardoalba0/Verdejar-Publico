@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/view_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".controller.ActivityLogin">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/img_app"
+            android:layout_width="@dimen/componente_normal"
+            android:layout_height="@dimen/componente_normal"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginStart="@dimen/espaco_pequeno"
+            android:layout_marginTop="@dimen/espaco_pequeno"
+            android:layout_marginEnd="@dimen/espaco_pequeno"
+            android:layout_marginBottom="@dimen/espaco_pequeno"
+            android:background="@drawable/shape_circulo_branco"
+            android:contentDescription="@string/str_emblema"
+            android:elevation="5dp"
+            android:padding="5dp"
+            android:src="@drawable/verdejarlogo"
+            android:transitionName="splash_transition"
+            app:tint="@color/white" />
+
+        <LinearLayout
+            android:id="@+id/l_login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/img_app"
+            android:background="@drawable/shape_quadrado_arr_branco"
+            android:elevation="5dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/espaco_pequeno">
+
+            <TextView
+                android:id="@+id/tv_titulo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/espaco_medio"
+                android:gravity="center"
+                android:text="@string/str_vamos_comecar"
+                android:textAllCaps="true"
+                android:textColor="?attr/colorSecondary"
+                android:textSize="@dimen/texto_grande"
+                android:textStyle="normal" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/edl_email"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/espaco_muito_pequeno"
+                android:hint="@string/str_email"
+                app:boxStrokeColor="?attr/colorPrimaryDark"
+                app:endIconMode="clear_text"
+                app:endIconTint="?attr/colorPrimaryDark"
+                app:errorEnabled="true"
+                app:hintAnimationEnabled="true"
+                app:hintEnabled="true"
+                app:hintTextColor="?attr/colorPrimaryDark"
+                app:startIconContentDescription="@string/str_email"
+                app:startIconDrawable="@drawable/ic_email"
+                app:startIconTint="?attr/colorSecondaryVariant">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edt_email"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textEmailAddress"
+                    android:textAllCaps="true"
+                    android:textColor="?attr/colorPrimaryDark"
+                    android:textSize="@dimen/texto_pequeno" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/edl_senha"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/espaco_muito_pequeno"
+                android:hint="@string/str_hint_senha"
+                app:boxStrokeColor="?attr/colorPrimaryDark"
+                app:endIconMode="password_toggle"
+                app:endIconTint="?attr/colorPrimaryDark"
+                app:errorEnabled="true"
+                app:hintAnimationEnabled="true"
+                app:hintEnabled="true"
+                app:hintTextColor="?attr/colorPrimaryDark"
+                app:startIconContentDescription="@string/str_hint_senha"
+                app:startIconDrawable="@drawable/ic_senha"
+                app:startIconTint="?attr/colorSecondaryVariant">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edt_senha"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textPassword"
+                    android:textAllCaps="true"
+                    android:textColor="?attr/colorPrimaryDark"
+                    android:textSize="@dimen/texto_pequeno" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_recuperarSenha"
+                style="@style/Widget.MaterialComponents.Button.TextButton.Icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/espaco_muito_pequeno"
+                android:backgroundTint="@color/white"
+                android:text="@string/str_esqueceu_senha"
+                android:textColor="?attr/colorPrimary"
+                android:textSize="@dimen/texto_pequeno"
+                app:icon="@drawable/ic_senha"
+                app:iconGravity="start"
+                app:iconTint="?attr/colorSecondaryVariant" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/espaco_pequeno"
+                android:background="@drawable/shape_quadrado_arr_primary"
+                android:elevation="5dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/bt_login"
+                    style="@style/Widget.MaterialComponents.Button.TextButton.Icon"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:gravity="center"
+                    android:text="@string/str_entrar"
+                    android:textColor="@color/ms_white"
+                    android:textSize="@dimen/texto_normal"
+                    app:icon="@drawable/ic_proximo"
+                    app:iconGravity="end"
+                    app:iconTint="@color/ms_white" />
+            </RelativeLayout>
+
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_cadastrar"
+                style="@style/Widget.MaterialComponents.Button.TextButton.Icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/espaco_pequeno"
+                android:text="@string/str_cadastrar"
+                android:textAllCaps="true"
+                android:textColor="?attr/colorPrimary"
+                android:textSize="@dimen/texto_pequeno"
+                android:textStyle="bold"
+                app:icon="@drawable/ic_usuario"
+                app:iconGravity="start"
+                app:iconTint="?attr/colorSecondaryVariant" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/l_footer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/l_login"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_loginGoogle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/espaco_muito_pequeno"
+                android:backgroundTint="@color/white"
+                android:elevation="5dp"
+                android:gravity="center"
+                android:padding="@dimen/espaco_pequeno"
+                android:text="@string/str_conta_google"
+                android:textAllCaps="true"
+                android:textColor="?attr/colorPrimaryDark"
+                android:textSize="@dimen/texto_pequeno"
+                android:transitionName="base_transition"
+                app:cornerRadius="@dimen/raio_circulo_medio"
+                app:icon="@drawable/ic_google"
+                app:iconTintMode="multiply" />
+        </LinearLayout>
+    </RelativeLayout>
+</ScrollView>

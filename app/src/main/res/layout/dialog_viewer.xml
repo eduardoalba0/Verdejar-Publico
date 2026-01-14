@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/componente_gigante">
+
+    <ImageView
+        android:id="@+id/img_viewer"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/componente_gigante"
+        android:contentDescription="@string/str_imagens"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_adicionar_galeria" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/bt_recusar"
+        style="@style/Widget.MaterialComponents.ExtendedFloatingActionButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignStart="@id/img_viewer"
+        android:layout_alignBottom="@id/img_viewer"
+        android:layout_marginStart="@dimen/espaco_grande"
+        android:layout_marginTop="@dimen/espaco_muito_pequeno"
+        android:layout_marginEnd="@dimen/espaco_muito_pequeno"
+        android:layout_marginBottom="@dimen/espaco_muito_pequeno"
+        android:outlineAmbientShadowColor="@color/float_transparent"
+        android:outlineSpotShadowColor="@color/float_transparent"
+        android:src="@drawable/ic_cancelar"
+        app:tint="@color/ms_white"
+        app:backgroundTint="@color/ms_black_38_opacity"
+        app:fabSize="normal" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/bt_aceitar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignEnd="@id/img_viewer"
+        android:layout_alignBottom="@id/img_viewer"
+        android:layout_marginStart="@dimen/espaco_muito_pequeno"
+        android:layout_marginTop="@dimen/espaco_muito_pequeno"
+        android:layout_marginEnd="@dimen/espaco_grande"
+        android:layout_marginBottom="@dimen/espaco_muito_pequeno"
+        android:outlineAmbientShadowColor="@color/float_transparent"
+        android:outlineSpotShadowColor="@color/float_transparent"
+        android:src="@drawable/ic_sucesso"
+        app:tint="@color/ms_white"
+        app:backgroundTint="@color/ms_black_38_opacity"
+        app:fabSize="normal" />
+
+</RelativeLayout>

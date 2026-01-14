@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/espaco_pequeno"
+    android:orientation="vertical">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/card_solo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/espaco_muito_pequeno"
+        android:elevation="5dp"
+        android:transitionName="solicitacao_transition"
+        app:cardCornerRadius="@dimen/raio_circulo_pequeno"
+        app:cardPreventCornerOverlap="true">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_gradient_branco"
+            android:padding="@dimen/espaco_muito_pequeno">
+
+            <Button
+                android:id="@+id/bt_solo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@id/img_solo"
+                android:layout_alignBottom="@id/img_solo"
+                android:background="@color/float_transparent"
+                android:textColor="@color/float_transparent" />
+
+            <ImageView
+                android:id="@+id/img_solo"
+                android:layout_width="@dimen/componente_pequeno"
+                android:layout_height="@dimen/componente_pequeno"
+                android:layout_centerVertical="true"
+                android:background="@drawable/shape_circulo_primary"
+                android:contentDescription="@string/str_emblema"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_solo"
+                app:tint="@color/white" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/edl_solo"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/espaco_muito_pequeno"
+                android:layout_toEndOf="@id/img_solo"
+                android:paddingStart="@dimen/espaco_pequeno"
+                app:boxBackgroundColor="@color/float_transparent"
+                app:boxStrokeColor="@color/float_transparent"
+                app:endIconDrawable="@drawable/ic_proximo"
+                app:endIconMode="custom"
+                app:endIconTint="?attr/colorPrimary"
+                app:helperTextEnabled="true"
+                app:hintAnimationEnabled="true"
+                app:hintEnabled="true"
+                app:hintTextColor="?attr/colorPrimaryDark">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edt_solo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@color/float_transparent"
+                    android:enabled="false"
+                    android:inputType="none"
+                    android:padding="0dp"
+                    android:textColor="?attr/colorPrimaryDark"
+                    android:textSize="@dimen/texto_normal" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

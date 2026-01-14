@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/view_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context=".controller.ActivitySplash">
+
+    <ImageView
+        android:id="@+id/img_app"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="30dp"
+        android:background="@drawable/shape_circulo_branco"
+        android:contentDescription="@string/str_emblema"
+        android:elevation="5dp"
+        android:padding="5dp"
+        android:src="@drawable/verdejarlogo"
+        android:transitionName="splash_transition"
+        app:tint="@color/white" />
+
+    <LinearLayout
+        android:id="@+id/tx_app"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/ballet"
+            android:text="Verdejar"
+            android:textColor="@color/white"
+            android:textSize="30pt"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tx_simple"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:text="@string/simple"
+            android:textColor="@color/white" />
+    </LinearLayout>
+
+</LinearLayout>
